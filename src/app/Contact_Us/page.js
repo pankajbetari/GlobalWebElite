@@ -61,8 +61,7 @@ const page = () => {
                             collaboration opportunities. Let us know how we can help!</p>
 
                         <p>You can also contact us at <b>globalwebelitesupport@gmail.com</b>  
-                        <span><  FaWhatsapp size={18}/> <b> +91 9576502251</b></span> for any
-                            queries.</p>
+                        for any queries.</p>
 
                     </div>
                     <div className={contactstyle.container_right}>
