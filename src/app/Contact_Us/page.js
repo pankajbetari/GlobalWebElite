@@ -60,8 +60,8 @@ const page = () => {
                         <p>We are available for questions, feedback, or
                             collaboration opportunities. Let us know how we can help!</p>
 
-                        <p>You can also contact us at <b>globalwebelitesupport@gmail.com</b> and 
-                        <span><  FaWhatsapp size={20}/></span> <b> +91 9576502251</b>for any
+                        <p>You can also contact us at <b>globalwebelitesupport@gmail.com</b>  
+                        <span><  FaWhatsapp size={18}/> <b> +91 9576502251</b></span> for any
                             queries.</p>
 
                     </div>
