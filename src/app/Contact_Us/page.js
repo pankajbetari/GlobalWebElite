@@ -4,6 +4,7 @@ import axios from 'axios'
 import Header from '../component/Header'
 import Footer from '../component/Footer'
 import contactstyle from "@/app/Contact_Us/contactpagestyle.module.css"
+import { FaWhatsapp } from "react-icons/fa6";
 
 const page = () => {
 
@@ -59,7 +60,8 @@ const page = () => {
                         <p>We are available for questions, feedback, or
                             collaboration opportunities. Let us know how we can help!</p>
 
-                        <p>You can also contact us at <b>globalwebelitesupport@gmail.com</b> for any
+                        <p>You can also contact us at <b>globalwebelitesupport@gmail.com</b> and 
+                        <span><  FaWhatsapp size={25}/><b>9576502251</b></span>for any
                             queries.</p>
 
                     </div>
